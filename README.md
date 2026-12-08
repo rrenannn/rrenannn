@@ -11,6 +11,7 @@
 
 ## Selected work
 
+- [Go Product REST API](https://github.com/rrenannn/apirest-go) — Go, Echo, PostgreSQL, SQLC, and Docker.
 - [AI Orchestrator](https://github.com/rrenannn/AI-orchestrator) — engineering workflow coordinating AI coding agents.
 
 ## Connect
