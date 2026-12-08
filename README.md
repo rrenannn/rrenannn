@@ -12,7 +12,6 @@
 ## Selected work
 
 - [AI Orchestrator](https://github.com/rrenannn/AI-orchestrator) — engineering workflow coordinating AI coding agents.
-- [Go REST API](https://github.com/rrenannn/apirest-go) — REST API built with Go, Echo, PostgreSQL, SQLC, and Docker.
 
 ## Connect
 
